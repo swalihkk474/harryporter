@@ -1,0 +1,6 @@
+{
+  "name": "Harry Potter Card Arena",
+  "description": "A cinematic 3D fantasy collectible card and wizarding duelling arena featuring a Hogwarts-inspired WebGL world, rarity-animated 3D cards, chest pack openings, unique spell VFX, multiplayer room duels, rankings, and economy administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
